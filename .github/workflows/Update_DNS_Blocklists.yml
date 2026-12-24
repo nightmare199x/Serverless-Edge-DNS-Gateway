@@ -2,7 +2,7 @@ name: Update DNS Blocklists
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '43 3 * * *' # daily, 10:43 Vietnam time, after blocklist_minimal
   workflow_dispatch:
 
 permissions:
